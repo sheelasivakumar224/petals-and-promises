@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.top,
+.footer{
+    background-color: #1F2937;
+}
+.top{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding-bottom: 40px;
+}
+.header{
+    padding: 20px;
+    display: flex;  
+    align-items: baseline; 
+    justify-content: space-between;
+}
+.nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 36px;
+}
+.nav ul a{
+    text-decoration: none;
+    color: #E5E7EB;
+    font-size: 18px;
+}
+.heading{
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: 800;
+}
+.banner{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+}
+.tagline{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.tag-desc{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+.welcome-section{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 500px;
+}
+button{
+    background-color: #3882F6;
+    color: white;
+    border: 0;
+    width: 120px;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.image-content{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+.gallery{
+    color: #1F2937;
+    font-weight: 900;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+}
+.img-cards{
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    flex-wrap: wrap;
+}
+.img-in-card img{
+    border-radius: 8px;
+    width: 200px;
+    height: 200px;
+}
+.cards div{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 100px;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+}
+.quote-content{
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+    /* text-align: center; */
+}
+.quote{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    text-align: center;
+}
+.author{
+    margin: 20px;
+    text-align: end;
+}
+.sign-up-page-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sign-up-container{
+    background-color: #3882F6;
+    margin: 50px;
+    padding: 30px;
+    display: flex;
+    color: white;
+    border-radius: 8px;
+    gap: 30px;
+}
+.text .p{
+    font-size: 14px;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.sign-up-button button{
+    border: 2px solid white;
+    border-radius: 4px;
+}
+.footer{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
